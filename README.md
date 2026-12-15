@@ -25,6 +25,12 @@ The manager checks this page for a newer version by itself and shows a green bar
 - Web dashboard and Discord control panel
 - Default and Light looks
 
+## Recent changes
+
+- **Server window icons:** each server's own window shows ASE (square) or ASA (round), green for PVE and orange for PVP, so the servers can be told apart on the taskbar.
+- **Profile edits stay until you save:** change settings in one profile, look at other profiles, come back and the changes are still there. They are written when you click Save or start the server.
+- **Custom maps:** maps added with + Map stay in the map list for every profile, and each map is listed once.
+
 ## Screenshots
 
 The ArkApi picture is from the ASE manager; the others are from the ASA manager, and the ASE manager has the same layout.
